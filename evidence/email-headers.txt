@@ -1,0 +1,29 @@
+SIMULATED PHISHING EMAIL HEADER EVIDENCE
+Case: Microsoft 365 Credential Phishing Investigation
+
+Return-Path: <security@micros0ft-support.com>
+
+Received: from mail.micros0ft-support.com
+    (203.0.113.77)
+    by mail.northstar-financial.com
+    with ESMTP;
+
+From: Microsoft Account Team
+    <security@micros0ft-support.com>
+
+Reply-To:
+    accountverify@outlook-security-help.com
+
+To:
+    j.smith@northstar-financial.com
+
+Subject:
+    URGENT: Your Microsoft 365 Account Will Be Disabled
+
+Authentication-Results:
+    spf=fail
+    dkim=none
+    dmarc=fail
+
+Message-ID:
+    <849201@mail.micros0ft-support.com>
